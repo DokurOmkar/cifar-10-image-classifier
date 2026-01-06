@@ -1,0 +1,9 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+cifar_data/
+
+# Python
+__pycache__/
+*.pyc
